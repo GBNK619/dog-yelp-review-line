@@ -25,3 +25,7 @@ The program around the line is deliberately plain: it validates the gate
 character count so the wording cannot drift, writes UTF-8 so the stars
 survive, and reads the file back to prove the bytes on disk are the line
 that was entered.
+
+## Validation
+
+Ran main.ts twice from a foreign working directory; output byte-identical, 184 characters, one line, within the 1-199 gate.
